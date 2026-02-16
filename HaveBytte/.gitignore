@@ -1,0 +1,10 @@
+﻿# Rider
+.idea/
+
+# .NET
+bin/
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
